@@ -1,0 +1,152 @@
+/* DIGITAL IDENTITY - STYLE.CSS */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Arial, sans-serif;
+}
+body{
+  background:#070714;
+  color:#fff;
+  line-height:1.6;
+}
+header{
+  background:#13132b;
+  padding:15px 20px;
+  position:sticky;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header h1{
+  font-size:20px;
+  color:#a78bfa;
+}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:14px;
+  font-size:14px;
+}
+nav a:hover{
+  color:#a78bfa;
+}
+.hero{
+  padding:50px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#1e1b4b,#312e81,#0f172a);
+}
+.hero h2{
+  font-size:34px;
+  line-height:1.2;
+}
+.hero h2 span{
+  color:#a78bfa;
+}
+.hero p{
+  max-width:650px;
+  margin:15px auto;
+  color:#cbd5e1;
+}
+.btn{
+  display:inline-block;
+  background:#7c3aed;
+  color:#fff;
+  padding:12px 22px;
+  border-radius:25px;
+  text-decoration:none;
+  margin:8px 5px;
+  font-weight:bold;
+  border:none;
+  cursor:pointer;
+}
+.btn2{
+  background:transparent;
+  border:1px solid #a78bfa;
+}
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+.card{
+  background:#1a1a2e;
+  border:1px solid #2e2e4a;
+  border-radius:15px;
+  padding:20px;
+  margin:20px 0;
+}
+.card h3{
+  color:#a78bfa;
+  margin-bottom:10px;
+}
+.card h4{
+  margin:15px 0 5px;
+  color:#e9d5ff;
+}
+.tag{
+  display:inline-block;
+  background:#2e1065;
+  padding:4px 12px;
+  border-radius:20px;
+  font-size:12px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+.box{
+  background:#25254a;
+  padding:15px;
+  border-radius:10px;
+}
+.small-margin{
+  margin-top:12px;
+}
+.quiz-q{
+  margin:15px 0;
+}
+.quiz-q label{
+  display:block;
+  background:#25254a;
+  padding:10px;
+  border-radius:10px;
+  margin:5px 0;
+  cursor:pointer;
+}
+.quiz-q label:hover{
+  background:#333366;
+}
+input[type="text"]{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  margin:10px 0;
+  color:#111;
+}
+#result, #footprintResult{
+  background:#0f172a;
+  border:1px dashed #a78bfa;
+  padding:15px;
+  border-radius:10px;
+  margin-top:15px;
+  display:none;
+}
+.note{
+  font-size:13px;
+  color:#94a3b8;
+  margin-top:10px;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  color:#94a3b8;
+  font-size:13px;
+}
+@media(max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .hero h2{font-size:26px}
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Identity — Who Are You Online?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🧠 Digital Identity</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#anon">Anonymous vs Real</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#footprint">Footprint</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p>Link with CYBERPSYCHOLOGY</p>
+  <h2>YOUR IDENTITY.<br>YOUR DATA.<br><span>YOUR ASSETS.</span></h2>
+  <p>Explore how people construct different identities on the internet. In real life you are one person. Online, you can be many.</p>
+  <a href="#about" class="btn">Explore Identity</a>
+  <a href="#quiz" class="btn btn2">Take Quiz</a>
+</section>
+
+<div class="container">
+
+<section id="about" class="card">
+  <span class="tag">WHAT IS DIGITAL IDENTITY?</span>
+  <h3>Who Are You Online?</h3>
+  <p><b>Easy meaning:</b> Digital Identity is the version of YOU that exists on the internet — your profile photo, bio, posts, comments, likes, and even what Google shows about you.</p>
+  <h4>🎭 Digital Self-Presentation</h4>
+  <p>We don't show our full life online. We choose what to show. We post the good photo, delete the bad one, use filters, write a cool bio. This is called <b>self-presentation</b> — managing how others see us.</p>
+  <h4>✨ Online Impression Management</h4>
+  <p>Impression Management = Trying to control what people think about you. Examples: Only posting achievements, deleting embarrassing comments, keeping Instagram aesthetic, using professional photo on LinkedIn.</p>
+  <p><b>Remember:</b> Everyone's online life looks perfect. It's edited, not real.</p>
+</section>
+
+<section id="anon" class="card">
+  <h3>👤 Anonymous vs Real Identity</h3>
+  <div class="grid">
+    <div class="box">
+      <b>Anonymous Identity</b><br>No real name, no photo.<br>✅ More honest, more free<br>❌ More rude, more trolling<br><i>Example: Reddit, anonymous gaming account</i>
+    </div>
+    <div class="box">
+      <b>Real Identity</b><br>Real name + photo.<br>✅ More careful, more trusted<br>❌ Less open, fear of judgement<br><i>Example: LinkedIn, Facebook with real name</i>
+    </div>
+  </div>
+  <p class="small-margin"><b>Which is the real you?</b> Both are you — just different versions you show in different places.</p>
+</section>
+
+<section id="quiz" class="card">
+  <h3>📝 Online Personality Quiz</h3>
+  <p>Answer honestly. No data is saved. Just for self-awareness.</p>
+  <div class="quiz-q">
+    <b>Q1. Your Instagram profile is...</b>
+    <label><input type="radio" name="q1" value="a"> A. Mostly real me, but best version</label>
+    <label><input type="radio" name="q1" value="b"> B. Completely different from real me</label>
+    <label><input type="radio" name="q1" value="c"> C. I don't have a profile</label>
+  </div>
+  <div class="quiz-q">
+    <b>Q2. Before posting a photo, you think about...</b>
+    <label><input type="radio" name="q2" value="a"> A. What people will think + future</label>
+    <label><input type="radio" name="q2" value="b"> B. Only likes</label>
+    <label><input type="radio" name="q2" value="c"> C. Nothing, just post</label>
+  </div>
+  <div class="quiz-q">
+    <b>Q3. On anonymous apps, you are...</b>
+    <label><input type="radio" name="q3" value="a"> A. Same as real life</label>
+    <label><input type="radio" name="q3" value="b"> B. Much more open / brave</label>
+    <label><input type="radio" name="q3" value="c"> C. I never use anonymous apps</label>
+  </div>
+  <div class="quiz-q">
+    <b>Q4. If your teacher saw your full online profile, you would feel...</b>
+    <label><input type="radio" name="q4" value="a"> A. Okay, it's mostly clean</label>
+    <label><input type="radio" name="q4" value="b"> B. Embarrassed, I would delete many things</label>
+    <label><input type="radio" name="q4" value="c"> C. I don't care</label>
+  </div>
+  <button class="btn" onclick="checkQuiz()">See My Result</button>
+  <div id="result"></div>
+</section>
+
+<section id="footprint" class="card">
+  <h3>👣 Digital Footprint Awareness</h3>
+  <p>Digital Footprint = Everything you leave behind online — even if you delete it. Posts, comments, searches, locations, photos tagged by friends.</p>
+  <p>Type a <b>fictional</b> username (do NOT type real password / real full name):</p>
+  <input type="text" id="username" placeholder="e.g. cool_student_123 (fictional only)">
+  <button class="btn" onclick="checkFootprint()">Check My Footprint Risk</button>
+  <div id="footprintResult"></div>
+  <p class="note">Note: This is a demo awareness tool. It does NOT search real internet. It teaches you what others can find from a username.</p>
+  <p><b>Golden Rule:</b> Before you post, ask — "Would I be okay if my teacher / future boss saw this in 5 years?"</p>
+</section>
+
+</div>
+<footer>Made by [Your Name] • BS Cyber Security, Semester 1 • Topic 5: Digital Identity<br>All examples are fictional.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
